@@ -1,5 +1,124 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=privacy-policy.html">
-<title>Battle RPS</title></head>
-<body><a href="privacy-policy.html">Battle RPS — Privacy Policy</a></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gingerbread Gambit: RPS — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 24px 18px 64px;
+    color: #1a1a2e; background: #fafafa;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8ef; background: #14141c; } a { color: #8ab4ff; } }
+  h1 { font-size: 1.7rem; margin-bottom: 4px; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-bottom: 1px solid #8883; padding-bottom: 4px; }
+  h3 { font-size: 1.05rem; margin-top: 1.4em; }
+  code { background: #8882; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  .updated { color: #888; font-size: 0.9rem; }
+  ul { padding-left: 1.3em; }
+  li { margin: 4px 0; }
+  a { color: #1565c0; }
+</style>
+</head>
+<body>
+<h1>Gingerbread Gambit: RPS — Privacy Policy</h1>
+<p class="updated"><strong>Last updated</strong>: 2026-08-31</p>
+<p>This privacy policy explains what data the Gingerbread Gambit: RPS mobile app collects, on both Android and iOS,,</p>
+<p>how it's used, and who it's shared with.</p>
+<h2>Who we are</h2>
+<p>Gingerbread Gambit: RPS (formerly "Battle RPS") is developed by an independent developer (the "Developer").</p>
+<p>Contact: <code>zivmiz88@gmail.com</code>.</p>
+<h2>Data we collect</h2>
+<p>The game collects the minimum amount of data needed to run the game.</p>
+<h3>Account data (only if you sign in)</h3>
+<p>Sign-in is optional. On Android you may sign in with Google; on iOS you may</p>
+<p>sign in with Google or with Apple.</p>
+<ul>
+  <li>Your display name and profile photo URL, as supplied by the provider</li>
+  <li>Your account identifier from that provider (used only inside Firebase)</li>
+  <li>If you use Sign in with Apple and choose "Hide My Email", we only ever receive Apple's relay address — never your real one.</li>
+</ul>
+<h3>Anonymous / guest mode</h3>
+<p>No account data is collected. The app generates an anonymous Firebase user</p>
+<p>identifier so your progress can be saved on our servers.</p>
+<h3>Gameplay data (all modes)</h3>
+<ul>
+  <li>In-game statistics: wins, losses, draws, level, XP, ELO, current and best streak</li>
+  <li>Per-weapon-type win counters (rock / paper / scissors) for the Profile "Favorite Plays" stat</li>
+  <li>Shop ownership: which board themes, soldier skin packs, emotes, and promo bundles you have purchased; which are currently equipped</li>
+  <li>In-game currency balance: coins and gems</li>
+  <li>Achievement unlocks (derived from your win and streak counts; not stored separately)</li>
+  <li>The timestamp of your last played game</li>
+  <li>For online matches only: the list of moves and RPS picks made during the match (for replay-based anti-cheat verification) and opponent matchmaking metadata (ELO range)</li>
+</ul>
+<h3>Push notification data (only if notifications are enabled)</h3>
+<ul>
+  <li>Firebase Cloud Messaging device token. Used solely to send you "your turn" reminders for in-progress online matches and announcement messages tied to the broadcast topic. Never shared with third parties.</li>
+  <li>You can disable notifications at any time via Settings → Notifications, which unsubscribes you from the topic and prevents new tokens from being registered.</li>
+</ul>
+<h3>In-app purchase data</h3>
+<ul>
+  <li>A purchase token (Android) or signed transaction (iOS) plus the product ID for each purchase. On Android this comes from Google Play Billing and is validated against Google's servers; on iOS it comes from Apple StoreKit and is validated against Apple's servers. Either way it is then stored under <code>users/{your_id}/processedPurchases/{token}</code> to prevent a double-grant.</li>
+  <li><strong>We never see your card number.</strong> Google Play and the Apple App Store handle all payment processing under their own privacy policies.</li>
+</ul>
+<h3>Advertising data (Google AdMob)</h3>
+<ul>
+  <li>The game shows two kinds of ad, both served by <strong>Google AdMob</strong>: - <strong>Opt-in rewarded video</strong> — you choose to watch an ad in exchange for in-game coins. Nothing happens unless you tap to start it. - <strong>Interstitial ads</strong> shown occasionally between matches. These are not opt-in, but they are rate-limited and never interrupt a match in progress. Purchasing "Remove Ads" removes them permanently.</li>
+  <li>To serve and measure ads, AdMob may collect device and usage information such as a device advertising identifier, IP address, and ad-interaction data, per <a href="https://support.google.com/admob/answer/6128543">Google's policies</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</li>
+  <li><strong>Consent (EEA/UK):</strong> before serving personalized ads to users in regions that require it, we present Google's consent form (User Messaging Platform). You can choose personalized or non-personalized ads; outside those regions standard ads are shown.</li>
+  <li><strong>iOS App Tracking Transparency:</strong> on iOS, before any ad request, the system asks your permission to track. If you decline, you still get the full game and can still watch rewarded ads — the ads are simply non-personalized. You can change this at any time in iOS Settings → Privacy &amp; Security → Tracking.</li>
+  <li>The game is a <strong>general-audience (13+)</strong> app; ad content is capped at a Teen-appropriate rating and is <strong>not</strong> child-directed.</li>
+</ul>
+<h3>Technical / diagnostic data</h3>
+<ul>
+  <li>Firebase Crashlytics: crash reports and stack traces (no personal content)</li>
+  <li>Firebase Analytics: screen-view events and game lifecycle events (<code>game_start</code>, <code>game_end</code>, <code>battle</code>, <code>screen_view</code>). These contain NO personally identifying information.</li>
+  <li>Firebase App Check: a device-attestation token — from Google Play Integrity on Android, and Apple App Attest on iOS — used solely to refuse calls that did not come from a genuine copy of the app. Generated and validated server-side; never persisted in your account record.</li>
+</ul>
+<h3>What we do NOT collect</h3>
+<ul>
+  <li>We do <strong>not</strong> collect your contacts, photos, location, or microphone data.</li>
+  <li>We do <strong>not</strong> collect emails or phone numbers.</li>
+  <li>We do <strong>not</strong> sell your personal data.</li>
+  <li>We do <strong>not</strong> ourselves build a profile of you across other apps or websites, and we do not sell or share your data with data brokers.</li>
+  <li>However, to be clear rather than reassuring: <strong>personalized ads served by Google AdMob do use a cross-app advertising identifier</strong>, which meets Apple's definition of tracking. That is why the App Store privacy label for this app lists "Data Used to Track You". Declining the iOS tracking prompt, or choosing non-personalized ads in the EEA/UK consent form, stops that.</li>
+</ul>
+<h2>How data is stored</h2>
+<ul>
+  <li>Firestore (Google Firebase) stores your account record and gameplay stats.</li>
+  <li>Firebase Realtime Database holds temporary online-match rooms.</li>
+  <li>Firebase Crashlytics + Analytics process diagnostics.</li>
+  <li>On-device DataStore stores your local preferences (sound on/off, etc.) and never leaves the device.</li>
+</ul>
+<p>All server storage is in Google's Firebase infrastructure. See Google's</p>
+<p>Firebase privacy terms: &lt;https://firebase.google.com/support/privacy&gt;.</p>
+<h2>Children</h2>
+<p>Battle RPS is rated for general audiences. We do not knowingly collect data</p>
+<p>from children under 13. If you believe a child has provided us with data,</p>
+<p>contact <code>zivmiz88@gmail.com</code> and we will delete it.</p>
+<h2>Your rights</h2>
+<p>You can:</p>
+<ul>
+  <li>Request deletion of your account and all associated data by emailing <code>zivmiz88@gmail.com</code> with the subject "Gingerbread Gambit — delete my data".</li>
+  <li>Uninstall the app at any time; this stops all local data collection. Server-side data may take up to 30 days to fully purge after account deletion.</li>
+  <li>Play as a guest without creating an account.</li>
+</ul>
+<h2>In-app purchases</h2>
+<p>Purchases are processed by <strong>Google Play Billing</strong> on Android and by the</p>
+<p><strong>Apple App Store</strong> on iOS. We never see your card number; each store handles</p>
+<p>all payment processing under its own privacy policy</p>
+<p>(<a href="https://play.google.com/about/play-terms/index.html">Google</a>,</p>
+<p><a href="https://www.apple.com/legal/privacy/">Apple</a>).</p>
+<p>Server-side, we validate every purchase before granting anything — against</p>
+<p>Google's Play Developer API on Android, and against Apple's App Store Server</p>
+<p>API on iOS — then write the grant to your account. We retain the purchase token + product ID + timestamp under your account record indefinitely so we can refund or audit if needed.</p>
+<h2>Changes to this policy</h2>
+<p>If we change this policy, we will update the "Last updated" date above and</p>
+<p>post the new policy inside the app before changes take effect for existing</p>
+<p>users.</p>
+<h2>Contact</h2>
+<p>Questions? Email <code>zivmiz88@gmail.com</code>.</p>
+</body>
+</html>
