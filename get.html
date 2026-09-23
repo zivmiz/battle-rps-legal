@@ -3,93 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get Gingerbread Gambit: RPS</title>
-<meta name="description" content="Download Gingerbread Gambit: RPS — chess meets Rock-Paper-Scissors. Free on iOS and Android.">
-
-<!-- Link previews (WhatsApp, iMessage, Twitter, Slack) -->
-<meta property="og:title" content="Gingerbread Gambit: RPS">
-<meta property="og:description" content="Chess meets Rock-Paper-Scissors. Free on iOS and Android.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://zivmiz.github.io/battle-rps-legal/get.html">
-<meta name="twitter:card" content="summary">
-
-<!-- Apple Smart App Banner: shows a native "Open/View" strip on Safari/iOS. -->
-<meta name="apple-itunes-app" content="app-id=6806858878">
-
-<style>
-  :root { color-scheme: light dark; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.6; max-width: 760px; margin: 0 auto; padding: 48px 18px 64px;
-    color: #1a1a2e; background: #fafafa; text-align: center;
-  }
-  @media (prefers-color-scheme: dark) { body { color: #e8e8ef; background: #14141c; } a { color: #8ab4ff; } }
-  h1 { font-size: 1.7rem; margin-bottom: 4px; }
-  .tagline { color: #888; margin-top: 0; margin-bottom: 32px; }
-  .store {
-    display: block; max-width: 320px; margin: 12px auto; padding: 16px 20px;
-    border-radius: 14px; border: 2px solid #8883; text-decoration: none;
-    font-weight: 600; font-size: 1.05rem; color: inherit; background: #fff2;
-  }
-  .store:hover { border-color: #1565c0; }
-  .store small { display: block; font-weight: 400; font-size: 0.85rem; color: #888; margin-top: 2px; }
-  .note { color: #888; font-size: 0.9rem; margin-top: 32px; }
-  a { color: #1565c0; }
-  /* Hidden until JS decides, so a redirected visitor never sees a flash of
-     both buttons. noscript re-shows them below. */
-  #choices { display: none; }
-</style>
+<title>Gingerbread Gambit: RPS — Get the game has moved</title>
+<!-- This page moved to gingerbreadgambit.com on 2026-09-23. Kept as a redirect
+     because older app builds, store history and review notes link here. -->
+<link rel="canonical" href="https://gingerbreadgambit.com/download">
+<meta name="robots" content="noindex,follow">
+<meta http-equiv="refresh" content="0; url=https://gingerbreadgambit.com/download">
+<script>location.replace("https://gingerbreadgambit.com/download" + location.hash);</script>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:640px;margin:0 auto;padding:48px 18px;line-height:1.6;text-align:center}</style>
 </head>
 <body>
-
-<h1>Gingerbread Gambit: RPS</h1>
-<p class="tagline">Chess meets Rock-Paper-Scissors. Free.</p>
-
-<div id="choices">
-  <a class="store" id="ios" href="https://apps.apple.com/app/id6806858878">
-    Download on the App Store
-    <small>iPhone &amp; iPad</small>
-  </a>
-  <a class="store" id="android" href="https://play.google.com/store/apps/details?id=com.battlerps.game">
-    Get it on Google Play
-    <small>Android</small>
-  </a>
-</div>
-
-<noscript>
-  <style>#choices { display: block; }</style>
-  <p class="note">Pick your platform above.</p>
-</noscript>
-
-<p class="note">
-  <a href="privacy-policy.html">Privacy Policy</a> &middot;
-  <a href="support.html">Support</a>
-</p>
-
-<script>
-(function () {
-  var ua = navigator.userAgent || "";
-
-  // iPadOS 13+ reports itself as a Mac, so a touch-capable "Mac" is an iPad.
-  var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
-              (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
-  // Exclude Windows Phone, which historically carried "Android" in some UAs.
-  var isAndroid = /Android/i.test(ua) && !/Windows Phone/i.test(ua);
-
-  var target = isIOS
-    ? document.getElementById("ios").href
-    : (isAndroid ? document.getElementById("android").href : null);
-
-  if (target) {
-    // `replace`, not `assign`: the redirect must not sit in history, or Back
-    // from the store bounces the visitor straight back here and forward again.
-    window.location.replace(target);
-  } else {
-    // Desktop, a bot, or an unrecognised device: show both and let them choose.
-    document.getElementById("choices").style.display = "block";
-  }
-})();
-</script>
-
+<p>The Gingerbread Gambit: RPS Get the game page has moved to<br>
+<a href="https://gingerbreadgambit.com/download">https://gingerbreadgambit.com/download</a></p>
 </body>
 </html>
